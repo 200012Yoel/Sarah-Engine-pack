@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "status": "experimental",
   "productionEnabled": false,
   "models": [
@@ -51,8 +51,315 @@
   ],
   "profiles": [
     {
+      "id": "iphone-x",
+      "name": "iPhone X",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true,
+      "note": "Requires iOS 16 compatible app build; test before offering"
+    },
+    {
+      "id": "iphone-xr",
+      "name": "iPhone XR",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-xs",
+      "name": "iPhone XS",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-xs-max",
+      "name": "iPhone XS Max",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-11",
+      "name": "iPhone 11",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-11-pro",
+      "name": "iPhone 11 Pro",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-11-pro-max",
+      "name": "iPhone 11 Pro Max",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-12-mini",
+      "name": "iPhone 12 mini",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-12",
+      "name": "iPhone 12",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-12-pro",
+      "name": "iPhone 12 Pro",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-12-pro-max",
+      "name": "iPhone 12 Pro Max",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-13-mini",
+      "name": "iPhone 13 mini",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-13",
+      "name": "iPhone 13",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-13-pro",
+      "name": "iPhone 13 Pro",
+      "tier": "compact",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 1024,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-13-pro-max",
+      "name": "iPhone 13 Pro Max",
+      "tier": "compact",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 1024,
+      "loadModelsSequentially": true
+    },
+    {
       "id": "iphone-14",
       "name": "iPhone 14",
+      "tier": "compact",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 1024,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-14-plus",
+      "name": "iPhone 14 Plus",
+      "tier": "compact",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 1024,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-14-pro",
+      "name": "iPhone 14 Pro",
+      "tier": "compact",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 1024,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-14-pro-max",
+      "name": "iPhone 14 Pro Max",
       "tier": "compact",
       "enabled": false,
       "availability": "device_test_pending",
@@ -85,8 +392,178 @@
       "loadModelsSequentially": true
     },
     {
+      "id": "iphone-15-plus",
+      "name": "iPhone 15 Plus",
+      "tier": "compact",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 1024,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-15-pro",
+      "name": "iPhone 15 Pro",
+      "tier": "balanced",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-standard",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 2048,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-15-pro-max",
+      "name": "iPhone 15 Pro Max",
+      "tier": "balanced",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-standard",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 2048,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-16e",
+      "name": "iPhone 16e",
+      "tier": "balanced",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-standard",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 2048,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-16",
+      "name": "iPhone 16",
+      "tier": "balanced",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-standard",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 2048,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-16-plus",
+      "name": "iPhone 16 Plus",
+      "tier": "balanced",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-standard",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 2048,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-16-pro",
+      "name": "iPhone 16 Pro",
+      "tier": "balanced",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-standard",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 2048,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-16-pro-max",
+      "name": "iPhone 16 Pro Max",
+      "tier": "balanced",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-standard",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 2048,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-17e",
+      "name": "iPhone 17e",
+      "tier": "balanced",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-standard",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 2048,
+      "loadModelsSequentially": true
+    },
+    {
       "id": "iphone-17",
       "name": "iPhone 17",
+      "tier": "balanced",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-standard",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 2048,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-air",
+      "name": "iPhone Air",
       "tier": "balanced",
       "enabled": false,
       "availability": "device_test_pending",
@@ -136,6 +613,40 @@
       "loadModelsSequentially": true
     },
     {
+      "id": "iphone-18",
+      "name": "iPhone 18",
+      "tier": "balanced",
+      "enabled": false,
+      "availability": "unverified_device",
+      "preferred": [
+        "chat-standard",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 2048,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-18-pro",
+      "name": "iPhone 18 Pro",
+      "tier": "balanced",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-standard",
+        "speech-standard"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 2048,
+      "loadModelsSequentially": true
+    },
+    {
       "id": "iphone-18-pro-max",
       "name": "iPhone 18 Pro Max",
       "tier": "balanced",
@@ -153,14 +664,37 @@
       "loadModelsSequentially": true
     },
     {
-      "id": "iphone-18",
-      "name": "iPhone 18",
-      "tier": "future",
+      "id": "iphone-se-2nd-generation",
+      "name": "iPhone SE (2nd generation)",
+      "tier": "lite",
       "enabled": false,
-      "availability": "unannounced_or_unverified",
-      "preferred": [],
-      "fallback": [],
-      "contextTokens": 2048,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
+      "loadModelsSequentially": true
+    },
+    {
+      "id": "iphone-se-3rd-generation",
+      "name": "iPhone SE (3rd generation)",
+      "tier": "lite",
+      "enabled": false,
+      "availability": "device_test_pending",
+      "preferred": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "fallback": [
+        "chat-lite",
+        "speech-lite"
+      ],
+      "contextTokens": 512,
       "loadModelsSequentially": true
     }
   ],
