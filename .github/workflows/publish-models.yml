@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/publish-models.yml'
+      - 'catalog/ios-v0.1.json'
 permissions:
   contents: write
 concurrency:
@@ -23,6 +24,11 @@ jobs:
           python3 - <<'PY'
           import json, subprocess, hashlib, pathlib
           data=json.load(open("catalog/ios-v0.1.json"))
+          ids = {m["id"] for m in data["models"]}
+          assert len({p["id"] for p in data["profiles"]}) == len(data["profiles"])
+          for profile in data["profiles"]:
+              assert profile["preferred"] and set(profile["preferred"] + profile["fallback"]) <= ids
+              assert not profile["enabled"], "Physical device verification still required"
           for model in data["models"]:
               target=pathlib.Path("dist") / model["file"]
               subprocess.run(["curl","--fail","--location","--retry","3","--connect-timeout","20","--output",str(target),model["url"]],check=True)
@@ -43,5 +49,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          tag="ios-models-v0.1-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          tag="ios-models-v0.1.1-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           gh release create "$tag" dist/* --target "$GITHUB_SHA" --prerelease --title "Sarah Engine experimental iOS weights" --notes "Upstream Qwen and Whisper model data; source and hashes in catalog.json. Not yet validated on iPhone or integrated into Local Agent LLM. Hebrew-to-French translation runtime is not included."
