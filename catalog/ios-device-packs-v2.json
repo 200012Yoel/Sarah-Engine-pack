@@ -10,7 +10,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone14,8": {
       "name": "iPhone 14 Plus",
@@ -20,7 +20,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone15,2": {
       "name": "iPhone 14 Pro",
@@ -30,7 +30,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone15,3": {
       "name": "iPhone 14 Pro Max",
@@ -40,7 +40,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone15,4": {
       "name": "iPhone 15",
@@ -50,7 +50,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone15,5": {
       "name": "iPhone 15 Plus",
@@ -60,7 +60,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone16,1": {
       "name": "iPhone 15 Pro",
@@ -70,7 +70,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone16,2": {
       "name": "iPhone 15 Pro Max",
@@ -80,7 +80,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone17,3": {
       "name": "iPhone 16",
@@ -90,7 +90,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone17,4": {
       "name": "iPhone 16 Plus",
@@ -100,7 +100,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone17,1": {
       "name": "iPhone 16 Pro",
@@ -110,7 +110,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone17,2": {
       "name": "iPhone 16 Pro Max",
@@ -120,7 +120,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone17,5": {
       "name": "iPhone 16e",
@@ -130,7 +130,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone18,3": {
       "name": "iPhone 17",
@@ -140,7 +140,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone18,1": {
       "name": "iPhone 17 Pro",
@@ -150,7 +150,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone18,2": {
       "name": "iPhone 17 Pro Max",
@@ -160,7 +160,7 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
     },
     "iPhone18,4": {
       "name": "iPhone Air",
@@ -170,7 +170,306 @@
       "chatBytes": 1117320736,
       "chatSHA256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
       "license": "Apache-2.0",
-      "speech": "Bundled OpenAI Whisper multilingual base Q5_1"
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)"
+    },
+    "iPhone9,1": {
+      "name": "iPhone 7",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": false,
+      "deviceValidation": "pending"
+    },
+    "iPhone9,3": {
+      "name": "iPhone 7",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": false,
+      "deviceValidation": "pending"
+    },
+    "iPhone9,2": {
+      "name": "iPhone 7 Plus",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": false,
+      "deviceValidation": "pending"
+    },
+    "iPhone9,4": {
+      "name": "iPhone 7 Plus",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": false,
+      "deviceValidation": "pending"
+    },
+    "iPhone10,3": {
+      "name": "iPhone X",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": false,
+      "deviceValidation": "pending"
+    },
+    "iPhone10,6": {
+      "name": "iPhone X",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": false,
+      "deviceValidation": "pending"
+    },
+    "iPhone11,8": {
+      "name": "iPhone XR",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone11,2": {
+      "name": "iPhone XS",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone11,4": {
+      "name": "iPhone XS Max",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone11,6": {
+      "name": "iPhone XS Max",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone12,1": {
+      "name": "iPhone 11",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone12,3": {
+      "name": "iPhone 11 Pro",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone12,5": {
+      "name": "iPhone 11 Pro Max",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone12,8": {
+      "name": "iPhone SE 2",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone13,1": {
+      "name": "iPhone 12 mini",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone13,2": {
+      "name": "iPhone 12",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone13,3": {
+      "name": "iPhone 12 Pro",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone13,4": {
+      "name": "iPhone 12 Pro Max",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone14,4": {
+      "name": "iPhone 13 mini",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone14,5": {
+      "name": "iPhone 13",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone14,2": {
+      "name": "iPhone 13 Pro",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone14,3": {
+      "name": "iPhone 13 Pro Max",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
+    },
+    "iPhone14,6": {
+      "name": "iPhone SE 3",
+      "contextTokens": 1024,
+      "chatFile": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatURL": "https://github.com/200012Yoel/Sarah-Engine-pack/releases/download/ios-models-v0.1.1-46474537005-1/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "chatBytes": 491400032,
+      "chatSHA256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "license": "Apache-2.0",
+      "speech": "Bundled OpenAI Whisper Base Q5_1 (never downloaded in a chat pack)",
+      "minimumAppIOS": "16.2",
+      "supportedByCurrentApp": true,
+      "deviceValidation": "pending"
     }
   }
 }
